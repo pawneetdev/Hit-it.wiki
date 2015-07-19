@@ -1,0 +1,3 @@
+Welcome to the Hit-it wiki!
+
+The game involved graphics using which an object(smiley) moves randomly into 9 boxes (arranged like number keys in the keyboard) and we have to press the key in which the object is currently present to increase the score within limited time. It consists of 3 levels, you can get to next level if your score crosses a minimum score required to clear that level. As the level increases, the speed of the smiley increase. Score was calculated and handled using File Handling (File streams). 
